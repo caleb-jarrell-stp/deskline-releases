@@ -10,7 +10,7 @@ Each edition updates itself to its own newer versions. Installing one over the o
 
 ## Install
 On the desk phone:
-1. Open this page in the phone's browser, go to **Releases**, and tap the newest file of the edition you want (see below).
+1. Open this page in the phone's browser, go to **Releases**, and tap the newest file of the edition you want (see above).
 2. Open the downloaded file and tap **Install**. If the phone says it blocks unknown sources, tap **Settings**, switch **Unknown sources** on, and open the file again.
 3. Tap **Open**. Setup shows you the rest, starting with making Deskline the home screen.
 
