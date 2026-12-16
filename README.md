@@ -1,0 +1,13 @@
+# Deskline
+
+A home screen and phone app for the **Grandstream GXV3370** desk phone. It doesn't work on other phones.
+
+## Install
+On the desk phone:
+1. Open this page in the phone's browser, go to **Releases**, and tap the newest `Deskline-….apk`.
+2. Open the downloaded file and tap **Install**. If the phone says it blocks unknown sources, tap **Settings**, switch **Unknown sources** on, and open the file again.
+3. Tap **Open**. Setup shows you the rest, starting with making Deskline the home screen.
+
+Your phone's account, contacts and call log stay as they are. Later versions show up on the phone by themselves, and it asks before it installs one.
+
+To remove it: Android's Settings > Apps > Deskline > Uninstall. Grandstream's own screens come back.
